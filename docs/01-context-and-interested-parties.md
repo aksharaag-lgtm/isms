@@ -88,9 +88,11 @@ Sciatech identifies interested parties that can affect, be affected by, or have 
 
 ## 5. Review and Maintenance
 
-The GRC Analyst is responsible for coordinating review of this document. The CISO is the designated approver.
-
-The document should be reviewed at least annually and when significant changes occur to Sciatech's business, technology, interested parties or applicable requirements.
+| Responsibility | Assigned Role |
+|---|---|
+| Document Owner | GRC Analyst |
+| Approval Authority | CISO |
+| Review Frequency | Annually or following significant organisational, technological or regulatory changes. |
 
 ## 6. Classification and Handling
 
