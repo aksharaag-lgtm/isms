@@ -86,9 +86,11 @@ The external systems and environments listed above are boundaries or dependencie
 
 ## 7. Approval and Maintenance
 
-The GRC Analyst is responsible for maintaining this scope document and coordinating reviews. The CISO is the designated approver.
-
-The scope should be reviewed at least annually and whenever significant changes could affect the ISMS boundaries or applicability.
+| Responsibility | Assigned Role |
+|---|---|
+| Document Owner | GRC Analyst |
+| Approval Authority | CISO |
+| Review Frequency | Annually or following significant organisational, technological or regulatory changes. |
 
 ## 8. Classification and Handling
 
