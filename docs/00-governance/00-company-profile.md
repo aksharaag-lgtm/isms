@@ -56,12 +56,14 @@ Sciatech does not store full card numbers.
 | Team | Employees |
 |---|---:|
 | Leadership | 3 |
-| Engineering and platform | 15 |
-| Data science | 5 |
-| Fraud analysts | 9 |
-| Security and compliance | 3 |
-| Sales and customer support | 3 |
-| HR and finance | 2 |
+| Engineering and Platform | 8 |
+| Data Science | 4 |
+| Fraud Operations | 8 |
+| Security and Compliance | 5 |
+| Sales and Customer Support | 2 |
+| Human Resources | 5 |
+| Finance | 3 |
+| Administration | 2 |
 | **Total** | **40** |
 
 ## 6. Legal and Contractual Requirements
