@@ -1,0 +1,24 @@
+﻿Asset ID,Asset Name,Description,Asset Category,Asset Owner,Location,Criticality,Classification
+AST-001,Customer Transaction Records,Transaction information received from banks and payment processors for fraud analysis.,Information,Fraud Operations Lead,AWS databases,High,Confidential
+AST-002,Employee Personal Records,"Employee details, payroll information, employment records and other HR-related information.",Information,HR Lead,HR system / Microsoft 365,Medium,Private
+AST-003,Fraud Analysis Records,"Fraud indicators, scoring results, risk classifications and analyst decisions.",Information,Fraud Operations Lead,AWS databases,High,Confidential
+AST-004,Source Code,"Application code, scripts and development files used to build and maintain the fraud-scoring platform.",Intellectual Property,Engineering Lead,GitHub repositories,High,Confidential
+AST-005,Customer Contracts and Agreements,"Contracts, service agreements, security requirements and data processing agreements.",Business Records,Sales Lead,Document repository,High,Confidential
+AST-006,Security Policies and Procedures,"Information security policies, access management procedures, incident response procedures and other ISMS documentation.",Documentation,CISO,Internal document repository,Medium,Internal
+AST-007,Financial Records,"Company financial statements, payroll expenditure, invoices and accounting records.",Financial Information,Finance Lead,Accounting system,Medium,Confidential
+AST-008,Security Logs,"Firewall logs, endpoint security logs, authentication records and system activity logs used for monitoring and investigations.",Security Information,CISO,Logging platform / AWS,High,Confidential
+AST-009,Backup Data,"Copies of important databases, application information, configurations and business records maintained for recovery.",Information,Engineering Lead,AWS backup storage,High,Confidential
+AST-010,Internal Network Infrastructure,"Network equipment, routers, switches, firewalls and network configurations supporting office connectivity.",Network Infrastructure,Engineering Lead,Dublin office,High,Internal
+AST-011,AWS Cloud Infrastructure,Cloud computing resources and services hosting the fraud-scoring platform.,Cloud Infrastructure,Engineering Lead,AWS cloud environment,High,Internal
+AST-012,Cloud Access Credentials and Keys,"API keys, access keys, service account credentials and other secrets used to access cloud resources.",Security Assets,CISO,Approved secrets manager,High,Confidential
+AST-013,Encryption Keys and Configurations,"Cryptographic keys, encryption configurations and key management information used to protect stored and transmitted data.",Security Assets,CISO,Approved key management service,High,Confidential
+AST-014,Employee Laptops,"Company-issued laptops used by employees to access corporate systems, applications and information.",Endpoints,Engineering Lead,Employee work locations,High,Internal
+AST-015,Production Databases,"Databases supporting transaction processing, fraud scoring and the storage of service information.",Technology Infrastructure,Engineering Lead,AWS cloud environment,High,Internal
+AST-016,Microsoft 365,"Email, collaboration and document management services used by employees.",Third-party Application,Engineering Lead,Microsoft Cloud,High,Internal
+AST-017,GitHub,Source code hosting and version control platform.,Third-party Application,Engineering Lead,GitHub Cloud,High,Confidential
+AST-018,Atlassian Services,"Jira and related tools used for project management, issue tracking and development activities.",Third-party Application,Engineering Lead,Atlassian Cloud,Medium,Internal
+AST-019,Office Premises,"Dublin office facilities, physical workspaces and access-controlled areas.",Physical Asset,Administration Lead,Dublin office,Medium,Internal
+AST-020,AI/ML Models and Model Artifacts,"Fraud detection models, model configurations, training datasets and model-related documentation.",Information / Intellectual Property,Data Science Lead,Approved development environment / AWS,High,Confidential
+AST-021,Identity and Access Management,"User and administrator accounts, permissions, authentication configurations and access control records.",Security / Identity Services,CISO,Identity provider / cloud environment,High,Confidential
+AST-022,Disaster Recovery Documentation,"Recovery procedures, backup restoration instructions and business continuity arrangements.",Documentation,Engineering Lead,Internal document repository,Medium,Internal
+AST-023,API Integrations,Interfaces and API configurations used to exchange information with banks and payment processors.,Application / Integration,Engineering Lead,AWS cloud environment,High,Confidential
